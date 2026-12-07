@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+  <rect width="600" height="330" fill="#FEFCE8"/>
+  <rect x="0" y="245" width="600" height="85" fill="#FDE68A"/>
+  <rect x="95" y="100" width="410" height="145" rx="4" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+  <rect x="95" y="84" width="410" height="20" fill="#D97706"/>
+  <rect x="130" y="126" width="52" height="36" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="202" y="126" width="52" height="36" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="274" y="126" width="52" height="36" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="346" y="126" width="52" height="36" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="418" y="126" width="52" height="36" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="265" y="182" width="70" height="63" fill="#D97706"/>
+  <text x="300" y="282" font-family="Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">INSTITUTO PEDAGÓGICO MINERVA</text>
+  <text x="300" y="304" font-family="Segoe UI, sans-serif" font-size="13" fill="#78350F" text-anchor="middle">Centro de Idiomas · Naucalpan Poniente</text>
+</svg>

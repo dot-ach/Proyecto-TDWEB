@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<usuarios>
+  <usuario id="USR-01" rol="alumno">
+    <nombre>Alan Cabrera Hernández</nombre>
+    <correo>alan.alumno@ejemplo.edu.mx</correo>
+    <password_hash>$2y$12$BPNNZ8OPHwCyIgZq7WunduDRD6WW/jOqvt10sF7mpZKD/Rt6y4xDu</password_hash>
+    <entidad_id>EST-01</entidad_id>
+  </usuario>
+  <usuario id="USR-02" rol="empresa">
+    <nombre>Reclutamiento Sistemas del Valle</nombre>
+    <correo>rh@sistemasvalle.mx</correo>
+    <password_hash>$2y$12$BPNNZ8OPHwCyIgZq7WunduDRD6WW/jOqvt10sF7mpZKD/Rt6y4xDu</password_hash>
+    <entidad_id>EMP-01</entidad_id>
+  </usuario>
+  <usuario id="USR-03" rol="academico">
+    <nombre>Coordinación Académica ESCOM</nombre>
+    <correo>vinculacion@escom.ipn.mx</correo>
+    <password_hash>$2y$12$BPNNZ8OPHwCyIgZq7WunduDRD6WW/jOqvt10sF7mpZKD/Rt6y4xDu</password_hash>
+    <entidad_id>INS-01</entidad_id>
+  </usuario>
+  <usuario id="USR-04" rol="alumno">
+    <nombre>Sofía Mendoza Ruiz</nombre>
+    <correo>sofia.alumno@ejemplo.edu.mx</correo>
+    <password_hash>$2y$12$BPNNZ8OPHwCyIgZq7WunduDRD6WW/jOqvt10sF7mpZKD/Rt6y4xDu</password_hash>
+    <entidad_id>EST-02</entidad_id>
+  </usuario>
+  <usuario id="USR-05" rol="empresa">
+    <nombre>Talento TechNorte</nombre>
+    <correo>rh@technorte.mx</correo>
+    <password_hash>$2y$12$BPNNZ8OPHwCyIgZq7WunduDRD6WW/jOqvt10sF7mpZKD/Rt6y4xDu</password_hash>
+    <entidad_id>EMP-02</entidad_id>
+  </usuario>
+</usuarios>

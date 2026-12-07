@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<postulaciones>
+  <postulacion id="POS-01" alumno_id="EST-01" vacante_id="VAC-01" estado="En revisión">
+    <fecha>2026-06-10</fecha>
+    <compatibilidad>100</compatibilidad>
+    <mensaje>Cuento con experiencia en desarrollo PHP 8, validación XSD y diseño con CSS3.</mensaje>
+  </postulacion>
+  <postulacion id="POS-02" alumno_id="EST-02" vacante_id="VAC-03" estado="Entrevista">
+    <fecha>2026-06-12</fecha>
+    <compatibilidad>100</compatibilidad>
+    <mensaje>Interesada en aplicar modelado estadístico y análisis numérico en proyectos reales.</mensaje>
+  </postulacion>
+</postulaciones>

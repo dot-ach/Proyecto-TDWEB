@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sector_productivo>
+  <empresas>
+    <empresa id="EMP-01">
+      <nombre>Sistemas y Datos del Valle S.A.</nombre>
+      <sector>Tecnología y Software</sector>
+      <direccion>Av. Insurgentes Sur 2410, Álvaro Obregón, CDMX</direccion>
+      <referencia>Frente a Metrobús La Bombilla · Zona Sur</referencia>
+      <latitud>19.3142</latitud>
+      <longitud>-99.1835</longitud>
+      <map_x>320</map_x>
+      <map_y>245</map_y>
+      <foto>assets/img/planteles/sede-sur.svg</foto>
+      <actividad_mensual unidad="Vacantes publicadas">
+        <periodo mes="Ene 2026" valor="5"/>
+        <periodo mes="Feb 2026" valor="7"/>
+        <periodo mes="Mar 2026" valor="6"/>
+        <periodo mes="Abr 2026" valor="9"/>
+        <periodo mes="May 2026" valor="11"/>
+        <periodo mes="Jun 2026" valor="9"/>
+      </actividad_mensual>
+    </empresa>
+
+    <empresa id="EMP-02">
+      <nombre>TechNorte Soluciones S.A. de C.V.</nombre>
+      <sector>Ingeniería de Software</sector>
+      <direccion>Av. Politécnico Nacional 1820, Gustavo A. Madero, CDMX</direccion>
+      <referencia>A 500 m de Metro Lindavista · Zona Norte</referencia>
+      <latitud>19.4910</latitud>
+      <longitud>-99.1350</longitud>
+      <map_x>455</map_x>
+      <map_y>75</map_y>
+      <foto>assets/img/planteles/technorte.svg</foto>
+      <actividad_mensual unidad="Vacantes publicadas">
+        <periodo mes="Ene 2026" valor="8"/>
+        <periodo mes="Feb 2026" valor="10"/>
+        <periodo mes="Mar 2026" valor="11"/>
+        <periodo mes="Abr 2026" valor="14"/>
+        <periodo mes="May 2026" valor="15"/>
+        <periodo mes="Jun 2026" valor="13"/>
+      </actividad_mensual>
+    </empresa>
+
+    <empresa id="EMP-03">
+      <nombre>LinguaGlobal Consultores</nombre>
+      <sector>Capacitación e Idiomas</sector>
+      <direccion>Blvd. Manuel Ávila Camacho 510, Naucalpan, Edo. Méx.</direccion>
+      <referencia>Cerca de Parque Naucalli · Zona Poniente</referencia>
+      <latitud>19.4795</latitud>
+      <longitud>-99.2390</longitud>
+      <map_x>160</map_x>
+      <map_y>125</map_y>
+      <foto>assets/img/planteles/linguaglobal.svg</foto>
+      <actividad_mensual unidad="Vacantes publicadas">
+        <periodo mes="Ene 2026" valor="3"/>
+        <periodo mes="Feb 2026" valor="4"/>
+        <periodo mes="Mar 2026" valor="5"/>
+        <periodo mes="Abr 2026" valor="5"/>
+        <periodo mes="May 2026" valor="6"/>
+        <periodo mes="Jun 2026" valor="6"/>
+      </actividad_mensual>
+    </empresa>
+
+    <empresa id="EMP-04">
+      <nombre>Editorial &amp; Humanidades MX</nombre>
+      <sector>Educación y Contenido Editorial</sector>
+      <direccion>Av. Universidad 840, Benito Juárez, CDMX</direccion>
+      <referencia>A 2 cuadras de Metro Zapata · Zona Centro</referencia>
+      <latitud>19.3712</latitud>
+      <longitud>-99.1650</longitud>
+      <map_x>380</map_x>
+      <map_y>195</map_y>
+      <foto>assets/img/planteles/editorial-mx.svg</foto>
+      <actividad_mensual unidad="Vacantes publicadas">
+        <periodo mes="Ene 2026" valor="4"/>
+        <periodo mes="Feb 2026" valor="6"/>
+        <periodo mes="Mar 2026" valor="7"/>
+        <periodo mes="Abr 2026" valor="8"/>
+        <periodo mes="May 2026" valor="7"/>
+        <periodo mes="Jun 2026" valor="8"/>
+      </actividad_mensual>
+    </empresa>
+  </empresas>
+
+  <vacantes>
+    <vacante id="VAC-01" empresa_id="EMP-01" categoria="Ingeniería y Computación" estado="activa">
+      <titulo>Desarrollador Backend PHP y XML Junior</titulo>
+      <modalidad>Híbrida</modalidad>
+      <salario_mensual>18500</salario_mensual>
+      <horas_semana>40</horas_semana>
+      <fecha_publicacion>2026-06-01</fecha_publicacion>
+      <habilidades_requeridas>
+        <habilidad nombre="PHP y Desarrollo Web" nivel_requerido="4"/>
+        <habilidad nombre="Bases de Datos y XML" nivel_requerido="3"/>
+        <habilidad nombre="HTML5 y CSS3" nivel_requerido="4"/>
+      </habilidades_requeridas>
+    </vacante>
+
+    <vacante id="VAC-02" empresa_id="EMP-02" categoria="Ingeniería y Computación" estado="activa">
+      <titulo>Ingeniero de Software Fullstack Web</titulo>
+      <modalidad>Presencial</modalidad>
+      <salario_mensual>22000</salario_mensual>
+      <horas_semana>40</horas_semana>
+      <fecha_publicacion>2026-06-05</fecha_publicacion>
+      <habilidades_requeridas>
+        <habilidad nombre="PHP y Desarrollo Web" nivel_requerido="4"/>
+        <habilidad nombre="Estructuras de Datos y Algoritmos" nivel_requerido="4"/>
+        <habilidad nombre="Bases de Datos y XML" nivel_requerido="4"/>
+        <habilidad nombre="HTML5 y CSS3" nivel_requerido="3"/>
+      </habilidades_requeridas>
+    </vacante>
+
+    <vacante id="VAC-03" empresa_id="EMP-01" categoria="Ciencias Exactas" estado="activa">
+      <titulo>Analista Cuantitativo y Ciencia de Datos</titulo>
+      <modalidad>Híbrida</modalidad>
+      <salario_mensual>20500</salario_mensual>
+      <horas_semana>35</horas_semana>
+      <fecha_publicacion>2026-06-08</fecha_publicacion>
+      <habilidades_requeridas>
+        <habilidad nombre="Python y Ciencia de Datos" nivel_requerido="4"/>
+        <habilidad nombre="Estadística Aplicada" nivel_requerido="4"/>
+        <habilidad nombre="Cálculo y Análisis Numérico" nivel_requerido="4"/>
+      </habilidades_requeridas>
+    </vacante>
+
+    <vacante id="VAC-04" empresa_id="EMP-03" categoria="Idiomas" estado="activa">
+      <titulo>Instructor de Inglés Corporativo Bilingüe</titulo>
+      <modalidad>Presencial</modalidad>
+      <salario_mensual>15500</salario_mensual>
+      <horas_semana>25</horas_semana>
+      <fecha_publicacion>2026-06-10</fecha_publicacion>
+      <habilidades_requeridas>
+        <habilidad nombre="Inglés Avanzado (C1/C2)" nivel_requerido="5"/>
+        <habilidad nombre="Didáctica y Planeación" nivel_requerido="4"/>
+        <habilidad nombre="Comunicación Académica" nivel_requerido="4"/>
+      </habilidades_requeridas>
+    </vacante>
+
+    <vacante id="VAC-05" empresa_id="EMP-04" categoria="Humanidades" estado="activa">
+      <titulo>Especialista en Diseño Instruccional Digital</titulo>
+      <modalidad>En línea</modalidad>
+      <salario_mensual>17000</salario_mensual>
+      <horas_semana>30</horas_semana>
+      <fecha_publicacion>2026-06-12</fecha_publicacion>
+      <habilidades_requeridas>
+        <habilidad nombre="Diseño Instruccional" nivel_requerido="4"/>
+        <habilidad nombre="Redacción y Edición" nivel_requerido="4"/>
+        <habilidad nombre="Gestión de Proyectos" nivel_requerido="3"/>
+      </habilidades_requeridas>
+    </vacante>
+
+    <vacante id="VAC-06" empresa_id="EMP-02" categoria="Ciencias Exactas" estado="activa">
+      <titulo>Docente / Mentor de Algoritmos y Cálculo</titulo>
+      <modalidad>En línea</modalidad>
+      <salario_mensual>16500</salario_mensual>
+      <horas_semana>20</horas_semana>
+      <fecha_publicacion>2026-06-15</fecha_publicacion>
+      <habilidades_requeridas>
+        <habilidad nombre="Estructuras de Datos y Algoritmos" nivel_requerido="4"/>
+        <habilidad nombre="Cálculo y Análisis Numérico" nivel_requerido="4"/>
+      </habilidades_requeridas>
+    </vacante>
+  </vacantes>
+</sector_productivo>

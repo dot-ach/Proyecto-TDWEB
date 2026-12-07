@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sistema_academico>
+  <instituciones>
+    <institucion id="INS-01">
+      <nombre>Escuela Superior de Cómputo (ESCOM - IPN)</nombre>
+      <direccion>Av. Juan de Dios Bátiz s/n, Gustavo A. Madero, CDMX</direccion>
+      <referencia>A 400 m de Metro Politécnico · Zona Norte</referencia>
+      <latitud>19.5045</latitud>
+      <longitud>-99.1469</longitud>
+      <map_x>430</map_x>
+      <map_y>58</map_y>
+      <foto>assets/img/planteles/escom.svg</foto>
+      <actividad_mensual unidad="Egresados vinculados">
+        <periodo mes="Ene 2026" valor="8"/>
+        <periodo mes="Feb 2026" valor="12"/>
+        <periodo mes="Mar 2026" valor="10"/>
+        <periodo mes="Abr 2026" valor="14"/>
+        <periodo mes="May 2026" valor="16"/>
+        <periodo mes="Jun 2026" valor="14"/>
+      </actividad_mensual>
+      <carreras>
+        <carrera id="CAR-01" categoria="Ingeniería y Computación">
+          <nombre>Ingeniería en Sistemas Computacionales</nombre>
+          <perfil_egreso>Profesionista capaz de diseñar, desarrollar e implementar sistemas de software, bases de datos y arquitecturas web seguras.</perfil_egreso>
+          <habilidades_carrera>
+            <habilidad nombre="PHP y Desarrollo Web" nivel_esperado="4"/>
+            <habilidad nombre="Bases de Datos y XML" nivel_esperado="4"/>
+            <habilidad nombre="Estructuras de Datos y Algoritmos" nivel_esperado="5"/>
+            <habilidad nombre="HTML5 y CSS3" nivel_esperado="4"/>
+          </habilidades_carrera>
+        </carrera>
+        <carrera id="CAR-02" categoria="Ingeniería y Computación">
+          <nombre>Ingeniería en Inteligencia Artificial</nombre>
+          <perfil_egreso>Especialista en modelado matemático, aprendizaje automático y procesamiento de datos a gran escala.</perfil_egreso>
+          <habilidades_carrera>
+            <habilidad nombre="Python y Ciencia de Datos" nivel_esperado="5"/>
+            <habilidad nombre="Bases de Datos y XML" nivel_esperado="4"/>
+            <habilidad nombre="Estadística Aplicada" nivel_esperado="4"/>
+          </habilidades_carrera>
+        </carrera>
+      </carreras>
+    </institucion>
+
+    <institucion id="INS-02">
+      <nombre>Colegio de Ciencias San Ángel</nombre>
+      <direccion>Av. Insurgentes Sur 2410, Álvaro Obregón, CDMX</direccion>
+      <referencia>Frente a estación Metrobús La Bombilla · Zona Sur</referencia>
+      <latitud>19.3142</latitud>
+      <longitud>-99.1835</longitud>
+      <map_x>345</map_x>
+      <map_y>256</map_y>
+      <foto>assets/img/planteles/san-angel.svg</foto>
+      <actividad_mensual unidad="Egresados vinculados">
+        <periodo mes="Ene 2026" valor="5"/>
+        <periodo mes="Feb 2026" valor="7"/>
+        <periodo mes="Mar 2026" valor="6"/>
+        <periodo mes="Abr 2026" valor="9"/>
+        <periodo mes="May 2026" valor="11"/>
+        <periodo mes="Jun 2026" valor="9"/>
+      </actividad_mensual>
+      <carreras>
+        <carrera id="CAR-03" categoria="Ciencias Exactas">
+          <nombre>Licenciatura en Matemáticas Aplicadas</nombre>
+          <perfil_egreso>Egresado con sólida formación en cálculo, modelado cuantitativo, análisis numérico y docencia en ciencias exactas.</perfil_egreso>
+          <habilidades_carrera>
+            <habilidad nombre="Cálculo y Análisis Numérico" nivel_esperado="5"/>
+            <habilidad nombre="Estadística Aplicada" nivel_esperado="4"/>
+            <habilidad nombre="Python y Ciencia de Datos" nivel_esperado="3"/>
+          </habilidades_carrera>
+        </carrera>
+      </carreras>
+    </institucion>
+
+    <institucion id="INS-03">
+      <nombre>Instituto Pedagógico Minerva</nombre>
+      <direccion>Blvd. Manuel Ávila Camacho 420, Naucalpan, Edo. Méx.</direccion>
+      <referencia>A 5 min de Torres de Satélite · Zona Poniente</referencia>
+      <latitud>19.4839</latitud>
+      <longitud>-99.2371</longitud>
+      <map_x>185</map_x>
+      <map_y>108</map_y>
+      <foto>assets/img/planteles/minerva.svg</foto>
+      <actividad_mensual unidad="Egresados vinculados">
+        <periodo mes="Ene 2026" valor="4"/>
+        <periodo mes="Feb 2026" valor="5"/>
+        <periodo mes="Mar 2026" valor="6"/>
+        <periodo mes="Abr 2026" valor="5"/>
+        <periodo mes="May 2026" valor="7"/>
+        <periodo mes="Jun 2026" valor="6"/>
+      </actividad_mensual>
+      <carreras>
+        <carrera id="CAR-04" categoria="Idiomas">
+          <nombre>Licenciatura en Enseñanza de Lenguas Extranjeras</nombre>
+          <perfil_egreso>Profesional bilingüe especializado en didáctica del inglés, evaluación certificada y diseño curricular.</perfil_egreso>
+          <habilidades_carrera>
+            <habilidad nombre="Inglés Avanzado (C1/C2)" nivel_esperado="5"/>
+            <habilidad nombre="Didáctica y Planeación" nivel_esperado="4"/>
+            <habilidad nombre="Comunicación Académica" nivel_esperado="4"/>
+          </habilidades_carrera>
+        </carrera>
+      </carreras>
+    </institucion>
+
+    <institucion id="INS-04">
+      <nombre>Centro Universitario Del Valle</nombre>
+      <direccion>Av. División del Norte 915, Benito Juárez, CDMX</direccion>
+      <referencia>Cerca de Parque de los Venados · Sede Central</referencia>
+      <latitud>19.3895</latitud>
+      <longitud>-99.1622</longitud>
+      <map_x>400</map_x>
+      <map_y>182</map_y>
+      <foto>assets/img/planteles/del-valle.svg</foto>
+      <actividad_mensual unidad="Egresados vinculados">
+        <periodo mes="Ene 2026" valor="6"/>
+        <periodo mes="Feb 2026" valor="6"/>
+        <periodo mes="Mar 2026" valor="8"/>
+        <periodo mes="Abr 2026" valor="9"/>
+        <periodo mes="May 2026" valor="7"/>
+        <periodo mes="Jun 2026" valor="8"/>
+      </actividad_mensual>
+      <carreras>
+        <carrera id="CAR-05" categoria="Humanidades">
+          <nombre>Licenciatura en Pedagogía y Gestión Educativa</nombre>
+          <perfil_egreso>Especialista en diseño instruccional, investigación educativa, redacción editorial y acompañamiento académico.</perfil_egreso>
+          <habilidades_carrera>
+            <habilidad nombre="Diseño Instruccional" nivel_esperado="4"/>
+            <habilidad nombre="Redacción y Edición" nivel_esperado="5"/>
+            <habilidad nombre="Gestión de Proyectos" nivel_esperado="4"/>
+          </habilidades_carrera>
+        </carrera>
+      </carreras>
+    </institucion>
+  </instituciones>
+
+  <alumnos>
+    <alumno id="EST-01" institucion_id="INS-01" carrera_id="CAR-01">
+      <nombre>Alan Cabrera Hernández</nombre>
+      <semestre>7</semestre>
+      <habilidades_alumno>
+        <habilidad nombre="PHP y Desarrollo Web" nivel="4"/>
+        <habilidad nombre="Bases de Datos y XML" nivel="5"/>
+        <habilidad nombre="Estructuras de Datos y Algoritmos" nivel="5"/>
+        <habilidad nombre="HTML5 y CSS3" nivel="4"/>
+      </habilidades_alumno>
+    </alumno>
+    <alumno id="EST-02" institucion_id="INS-02" carrera_id="CAR-03">
+      <nombre>Sofía Mendoza Ruiz</nombre>
+      <semestre>8</semestre>
+      <habilidades_alumno>
+        <habilidad nombre="Cálculo y Análisis Numérico" nivel="5"/>
+        <habilidad nombre="Estadística Aplicada" nivel="4"/>
+        <habilidad nombre="Python y Ciencia de Datos" nivel="4"/>
+        <habilidad nombre="Inglés Avanzado (C1/C2)" nivel="3"/>
+      </habilidades_alumno>
+    </alumno>
+  </alumnos>
+</sistema_academico>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+  <rect width="600" height="330" fill="#FEFCE8"/>
+  <rect x="0" y="245" width="600" height="85" fill="#FDE68A"/>
+  <rect x="140" y="65" width="320" height="180" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <rect x="140" y="65" width="320" height="24" rx="4" fill="#0F172A"/>
+  <rect x="170" y="110" width="70" height="45" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="265" y="110" width="70" height="45" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="360" y="110" width="70" height="45" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="265" y="178" width="70" height="67" fill="#EAB308"/>
+  <text x="300" y="282" font-family="Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">SISTEMAS Y DATOS DEL VALLE S.A.</text>
+  <text x="300" y="304" font-family="Segoe UI, sans-serif" font-size="13" fill="#78350F" text-anchor="middle">Sede Corporativa Sur · Insurgentes</text>
+</svg>

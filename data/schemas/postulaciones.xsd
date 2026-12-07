@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="EstadoPostulacionType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Enviada"/>
+      <xs:enumeration value="En revisión"/>
+      <xs:enumeration value="Entrevista"/>
+      <xs:enumeration value="Aceptada"/>
+      <xs:enumeration value="Rechazada"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="postulaciones">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="postulacion" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="fecha" type="xs:date"/>
+              <xs:element name="compatibilidad" type="xs:integer"/>
+              <xs:element name="mensaje" type="xs:string" minOccurs="0"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:string" use="required"/>
+            <xs:attribute name="alumno_id" type="xs:string" use="required"/>
+            <xs:attribute name="vacante_id" type="xs:string" use="required"/>
+            <xs:attribute name="estado" type="EstadoPostulacionType" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

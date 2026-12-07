@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+  <rect width="600" height="330" fill="#FEFCE8"/>
+  <rect x="0" y="245" width="600" height="85" fill="#FDE68A"/>
+  <rect x="135" y="80" width="330" height="165" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <rect x="135" y="80" width="330" height="22" rx="4" fill="#D97706"/>
+  <rect x="165" y="120" width="65" height="40" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="268" y="120" width="65" height="40" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="370" y="120" width="65" height="40" fill="#FEF9C3" stroke="#D97706"/>
+  <rect x="265" y="180" width="70" height="65" fill="#D97706"/>
+  <text x="300" y="282" font-family="Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">LINGUAGLOBAL CONSULTORES</text>
+  <text x="300" y="304" font-family="Segoe UI, sans-serif" font-size="13" fill="#78350F" text-anchor="middle">Sede Poniente · Naucalpan</text>
+</svg>

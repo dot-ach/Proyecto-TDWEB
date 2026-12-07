@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+  <rect width="600" height="330" fill="#FEFCE8"/>
+  <rect x="0" y="245" width="600" height="85" fill="#FDE68A"/>
+  <rect x="90" y="95" width="420" height="150" rx="4" fill="#FFFFFF" stroke="#CA8A04" stroke-width="2"/>
+  <rect x="90" y="80" width="420" height="20" fill="#EAB308"/>
+  <rect x="125" y="122" width="55" height="38" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="200" y="122" width="55" height="38" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="275" y="122" width="55" height="38" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="350" y="122" width="55" height="38" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="425" y="122" width="55" height="38" fill="#FEF9C3" stroke="#CA8A04"/>
+  <rect x="265" y="182" width="70" height="63" fill="#EAB308"/>
+  <text x="300" y="282" font-family="Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="#0F172A" text-anchor="middle">ESCOM - IPN (ZACATENCO)</text>
+  <text x="300" y="304" font-family="Segoe UI, sans-serif" font-size="13" fill="#78350F" text-anchor="middle">Unidad Académica · Zona Norte CDMX</text>
+</svg>

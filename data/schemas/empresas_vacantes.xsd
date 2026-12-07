@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="NivelType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="5"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="CategoriaType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Ingeniería y Computación"/>
+      <xs:enumeration value="Ciencias Exactas"/>
+      <xs:enumeration value="Idiomas"/>
+      <xs:enumeration value="Humanidades"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="ModalidadType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Presencial"/>
+      <xs:enumeration value="Híbrida"/>
+      <xs:enumeration value="En línea"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="EstadoVacanteType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="activa"/>
+      <xs:enumeration value="cerrada"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="sector_productivo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="empresas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="empresa" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="nombre" type="xs:string"/>
+                    <xs:element name="sector" type="xs:string"/>
+                    <xs:element name="direccion" type="xs:string"/>
+                    <xs:element name="referencia" type="xs:string"/>
+                    <xs:element name="latitud" type="xs:decimal"/>
+                    <xs:element name="longitud" type="xs:decimal"/>
+                    <xs:element name="map_x" type="xs:integer"/>
+                    <xs:element name="map_y" type="xs:integer"/>
+                    <xs:element name="foto" type="xs:string"/>
+                    <xs:element name="actividad_mensual">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="periodo" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:attribute name="mes" type="xs:string" use="required"/>
+                              <xs:attribute name="valor" type="xs:integer" use="required"/>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="unidad" type="xs:string" use="required"/>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="id" type="xs:string" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="vacantes">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="vacante" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="titulo" type="xs:string"/>
+                    <xs:element name="modalidad" type="ModalidadType"/>
+                    <xs:element name="salario_mensual" type="xs:integer"/>
+                    <xs:element name="horas_semana" type="xs:integer"/>
+                    <xs:element name="fecha_publicacion" type="xs:date"/>
+                    <xs:element name="habilidades_requeridas">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="habilidad" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:attribute name="nombre" type="xs:string" use="required"/>
+                              <xs:attribute name="nivel_requerido" type="NivelType" use="required"/>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                  <xs:attribute name="id" type="xs:string" use="required"/>
+                  <xs:attribute name="empresa_id" type="xs:string" use="required"/>
+                  <xs:attribute name="categoria" type="CategoriaType" use="required"/>
+                  <xs:attribute name="estado" type="EstadoVacanteType" use="required"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>
