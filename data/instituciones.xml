@@ -2,11 +2,12 @@
 <sistema_academico>
   <instituciones>
     <institucion id="INS-01">
-      <nombre>Escuela Superior de Cómputo (ESCOM - IPN)</nombre>
-      <direccion>Av. Juan de Dios Bátiz s/n, Gustavo A. Madero, CDMX</direccion>
-      <referencia>A 400 m de Metro Politécnico · Zona Norte</referencia>
-      <latitud>19.5045</latitud>
-      <longitud>-99.1469</longitud>
+      <nombre>Consorcio TCA</nombre>
+      <direccion>Calzada General Mariano Escobedo 366, 11590 Miguel Hidalgo, CDMX, Ciudad de México</direccion>
+      <referencia>Sobre Calzada Mariano Escobedo, en la zona limítrofe entre Anzures y Chapultepec
+        Morales / Polanco</referencia>
+      <latitud>19.4362966</latitud>
+      <longitud>-99.1828535</longitud>
       <map_x>430</map_x>
       <map_y>58</map_y>
       <foto>assets/img/planteles/escom.svg</foto>
@@ -19,23 +20,28 @@
         <periodo mes="Jun 2026" valor="14"/>
       </actividad_mensual>
       <carreras>
-        <carrera id="CAR-01" categoria="Ingeniería y Computación">
-          <nombre>Ingeniería en Sistemas Computacionales</nombre>
-          <perfil_egreso>Profesionista capaz de diseñar, desarrollar e implementar sistemas de software, bases de datos y arquitecturas web seguras.</perfil_egreso>
+        <carrera id="CAR-01" categoria="Ingeniería en Comunicaciones y Electrónica">
+          <nombre>Ingeniería en Comunicaciones y Electrónica</nombre>
+          <perfil_egreso>El egresado de Ingeniería en Comunicaciones y Electrónica está preparado
+            para diseñar, construir, operar y dar mantenimiento a sistemas electrónicos y redes de
+            telecomunicaciones, resolviendo problemas industriales y tecnológicos con un enfoque
+            ético y normativo</perfil_egreso>
           <habilidades_carrera>
-            <habilidad nombre="PHP y Desarrollo Web" nivel_esperado="4"/>
-            <habilidad nombre="Bases de Datos y XML" nivel_esperado="4"/>
-            <habilidad nombre="Estructuras de Datos y Algoritmos" nivel_esperado="5"/>
-            <habilidad nombre="HTML5 y CSS3" nivel_esperado="4"/>
+            <habilidad nombre="Instrumentación, control y diagnóstico" nivel_esperado="4" />
+            <habilidad nombre="Diseño y prueba de circuitos" nivel_esperado="4" />
+            <habilidad nombre="Redes y telecomunicaciones" nivel_esperado="5" />
+            <habilidad nombre="Poseer habilidades de razonamiento lógico-matemático"
+              nivel_esperado="4" />
           </habilidades_carrera>
         </carrera>
-        <carrera id="CAR-02" categoria="Ingeniería y Computación">
-          <nombre>Ingeniería en Inteligencia Artificial</nombre>
-          <perfil_egreso>Especialista en modelado matemático, aprendizaje automático y procesamiento de datos a gran escala.</perfil_egreso>
+        <carrera id="CAR-02" categoria="Ingeniería en mecatrónica">
+          <nombre>Ingeniería en mecatrónica</nombre>
+          <perfil_egreso>formación multidisciplinaria que combina mecánica, electrónica, control y
+            programación para diseñar, construir y automatizar sistemas inteligentes.</perfil_egreso>
           <habilidades_carrera>
-            <habilidad nombre="Python y Ciencia de Datos" nivel_esperado="5"/>
-            <habilidad nombre="Bases de Datos y XML" nivel_esperado="4"/>
-            <habilidad nombre="Estadística Aplicada" nivel_esperado="4"/>
+            <habilidad nombre="Mecánica y diseño" nivel_esperado="5" />
+            <habilidad nombre="Electrónica y control" nivel_esperado="4" />
+            <habilidad nombre="Programación y software" nivel_esperado="4" />
           </habilidades_carrera>
         </carrera>
       </carreras>
