@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 require_once __DIR__ . '/src/auth.php';
@@ -12,22 +13,22 @@ $sedes = [];
 
 // Cargar instituciones académicas
 foreach ($academicoXml->instituciones->institucion as $inst) {
-    $numCarreras = isset($inst->carreras->carrera) ? count($inst->carreras->carrera) : 0;
-    $catPrincipal = 'Académica';
-    if ($numCarreras > 0) {
-        $catPrincipal = (string)$inst->carreras->carrera[0]['categoria'];
-    }
-    $sedes[] = [
-        'id' => (string)$inst['id'],
-        'tipo' => 'Institución',
-        'nombre' => (string)$inst->nombre,
-        'categoria' => $catPrincipal,
-        'direccion' => (string)$inst->direccion,
-        'map_x' => (int)$inst->map_x,
-        'map_y' => (int)$inst->map_y,
-        'conteo' => $numCarreras,
-        'etiqueta_conteo' => $numCarreras . ($numCarreras === 1 ? ' carrera' : ' carreras'),
-    ];
+  $numCarreras = isset($inst->carreras->carrera) ? count($inst->carreras->carrera) : 0;
+  $catPrincipal = 'Académica';
+  if ($numCarreras > 0) {
+    $catPrincipal = (string)$inst->carreras->carrera[0]['categoria'];
+  }
+  $sedes[] = [
+    'id' => (string)$inst['id'],
+    'tipo' => 'Institución',
+    'nombre' => (string)$inst->nombre,
+    'categoria' => $catPrincipal,
+    'direccion' => (string)$inst->direccion,
+    'map_x' => (int)$inst->map_x,
+    'map_y' => (int)$inst->map_y,
+    'conteo' => $numCarreras,
+    'etiqueta_conteo' => $numCarreras . ($numCarreras === 1 ? ' carrera' : ' carreras'),
+  ];
 }
 
 // Contar vacantes activas por empresa y sumar horas
@@ -36,48 +37,50 @@ $sumaHoras = 0;
 $vacantesPorEmpresa = [];
 
 foreach ($sectorXml->vacantes->vacante as $vac) {
-    if ((string)$vac['estado'] === 'activa') {
-        $vacantesActivas++;
-        $sumaHoras += (int)$vac->horas_semana;
-        $empId = (string)$vac['empresa_id'];
-        $vacantesPorEmpresa[$empId] = ($vacantesPorEmpresa[$empId] ?? 0) + 1;
-    }
+  if ((string)$vac['estado'] === 'activa') {
+    $vacantesActivas++;
+    $sumaHoras += (int)$vac->horas_semana;
+    $empId = (string)$vac['empresa_id'];
+    $vacantesPorEmpresa[$empId] = ($vacantesPorEmpresa[$empId] ?? 0) + 1;
+  }
 }
 
 foreach ($sectorXml->empresas->empresa as $emp) {
-    $empId = (string)$emp['id'];
-    $numVac = $vacantesPorEmpresa[$empId] ?? 0;
-    $sedes[] = [
-        'id' => $empId,
-        'tipo' => 'Empresa',
-        'nombre' => (string)$emp->nombre,
-        'categoria' => (string)$emp->sector,
-        'direccion' => (string)$emp->direccion,
-        'map_x' => (int)$emp->map_x,
-        'map_y' => (int)$emp->map_y,
-        'conteo' => $numVac,
-        'etiqueta_conteo' => $numVac . ($numVac === 1 ? ' vacante' : ' vacantes'),
-    ];
+  $empId = (string)$emp['id'];
+  $numVac = $vacantesPorEmpresa[$empId] ?? 0;
+  $sedes[] = [
+    'id' => $empId,
+    'tipo' => 'Empresa',
+    'nombre' => (string)$emp->nombre,
+    'categoria' => (string)$emp->sector,
+    'direccion' => (string)$emp->direccion,
+    'map_x' => (int)$emp->map_x,
+    'map_y' => (int)$emp->map_y,
+    'conteo' => $numVac,
+    'etiqueta_conteo' => $numVac . ($numVac === 1 ? ' vacante' : ' vacantes'),
+  ];
 }
 
 $totalSedes = count($sedes);
 $promedioHoras = $vacantesActivas > 0 ? round($sumaHoras / $vacantesActivas, 1) : 0;
 $sedeInicial = $sedes[0] ?? [
-    'id' => 'INS-01',
-    'nombre' => 'Sin sedes registradas',
-    'direccion' => '',
-    'categoria' => '',
-    'etiqueta_conteo' => '0',
+  'id' => 'INS-01',
+  'nombre' => 'Sin sedes registradas',
+  'direccion' => '',
+  'categoria' => '',
+  'etiqueta_conteo' => '0',
 ];
 ?>
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Profesional Linker | Inicio y Mapa de Vinculación</title>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
+
 <body>
 
   <header class="navbar">
@@ -190,21 +193,23 @@ $sedeInicial = $sedes[0] ?? [
                   <!-- Marcadores generados desde XML en PHP -->
                   <?php foreach ($sedes as $idx => $s): ?>
                     <?php
-                      $esInst = $s['tipo'] === 'Institución';
-                      $colorPin = $esInst ? '#EAB308' : '#0F172A';
-                      $colorTexto = $esInst ? '#0F172A' : '#FFFFFF';
-                      $nombreCorto = trim(explode('(', $s['nombre'])[0]);
-                      if (mb_strlen($nombreCorto) > 22) {
-                          $nombreCorto = mb_substr($nombreCorto, 0, 20) . '…';
-                      }
+                    $esInst = $s['tipo'] === 'Institución';
+                    $colorPin = $esInst ? '#EAB308' : '#0F172A';
+                    $colorTexto = $esInst ? '#0F172A' : '#FFFFFF';
+                    $nombreCorto = trim(explode('(', $s['nombre'])[0]);
+                    $largo = function_exists('mb_strlen') ? mb_strlen($nombreCorto) : strlen($nombreCorto);
+                    if ($largo > 22) {
+                      $recorte = function_exists('mb_substr') ? mb_substr($nombreCorto, 0, 20) : substr($nombreCorto, 0, 20);
+                      $nombreCorto = $recorte . '…';
+                    }
                     ?>
                     <g transform="translate(<?= (int)$s['map_x'] ?>, <?= (int)$s['map_y'] ?>)"
-                       style="cursor:pointer;"
-                       class="js-preview-only"
-                       data-sede-id="<?= e($s['id']) ?>"
-                       data-nombre="<?= e($s['nombre']) ?>"
-                       data-direccion="<?= e($s['direccion']) ?>"
-                       data-resumen="<?= e($s['tipo'] . ' · ' . $s['categoria'] . ' · ' . $s['etiqueta_conteo']) ?>">
+                      style="cursor:pointer;"
+                      class="js-preview-only"
+                      data-sede-id="<?= e($s['id']) ?>"
+                      data-nombre="<?= e($s['nombre']) ?>"
+                      data-direccion="<?= e($s['direccion']) ?>"
+                      data-resumen="<?= e($s['tipo'] . ' · ' . $s['categoria'] . ' · ' . $s['etiqueta_conteo']) ?>">
                       <circle r="12" fill="<?= $colorPin ?>" stroke="<?= $esInst ? '#0F172A' : '#EAB308' ?>" stroke-width="2" />
                       <text y="4" text-anchor="middle" font-size="10" font-weight="800" fill="<?= $colorTexto ?>"><?= (int)$s['conteo'] ?></text>
                       <text y="-16" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A"><?= e($nombreCorto) ?></text>
@@ -234,11 +239,11 @@ $sedeInicial = $sedes[0] ?? [
                 <?php foreach (array_slice($sedes, 0, 5) as $idx => $s): ?>
                   <li>
                     <a href="explorar.php?sede_id=<?= urlencode($s['id']) ?>"
-                       class="school-quick-item js-preview-only <?= $idx === 0 ? 'active' : '' ?>"
-                       data-sede-id="<?= e($s['id']) ?>"
-                       data-nombre="<?= e($s['nombre']) ?>"
-                       data-direccion="<?= e($s['direccion']) ?>"
-                       data-resumen="<?= e($s['tipo'] . ' · ' . $s['categoria'] . ' · ' . $s['etiqueta_conteo']) ?>">
+                      class="school-quick-item js-preview-only <?= $idx === 0 ? 'active' : '' ?>"
+                      data-sede-id="<?= e($s['id']) ?>"
+                      data-nombre="<?= e($s['nombre']) ?>"
+                      data-direccion="<?= e($s['direccion']) ?>"
+                      data-resumen="<?= e($s['tipo'] . ' · ' . $s['categoria'] . ' · ' . $s['etiqueta_conteo']) ?>">
                       <div class="school-quick-name"><?= e($s['nombre']) ?></div>
                       <div class="school-quick-meta"><?= e($s['tipo']) ?> · <?= e($s['etiqueta_conteo']) ?></div>
                     </a>
@@ -284,12 +289,21 @@ $sedeInicial = $sedes[0] ?? [
         <div class="identity-grid">
           <div class="identity-card">
             <h3>Misión</h3>
-            <p>Facilitar y agilizar la vinculación entre instituciones educativas y profesionales de la enseñanza y el sector productivo mediante una plataforma digital transparente, centralizada y eficiente, garantizando que cada perfil encuentre oportunidades acordes a sus competencias académicas.</p>
+            <p>Conectar el talento estudiantil, recién egresado y egresado con el sector empresarial mediante una plataforma
+              tecnológica intuitiva e inteligente que facilite la inserción laboral a través del análisis y comparación de competencias
+              profesionales.
+              Profesional Linker busca fortalecer la relación entre las instituciones educativas y las empresas, permitiendo que las
+              primeras impulsen la empleabilidad de sus estudiantes y que las segundas encuentren candidatos con perfiles
+              académicos y habilidades acordes con sus necesidades.</p>
           </div>
 
           <div class="identity-card">
             <h3>Visión</h3>
-            <p>Consolidarnos en los próximos cinco años como la red líder de reclutamiento y gestión de talento académico a nivel nacional, transformando la vinculación entre escuelas, egresados y empresas mediante procesos digitales ágiles, verificables y accesibles.</p>
+            <p>Consolidarse como una plataforma líder de vinculación académico-laboral a nivel nacional, convirtiéndose en un puente
+              tecnológico entre las instituciones de educación superior, el talento profesional emergente y el sector empresarial.
+              Se busca transformar los procesos tradicionales de reclutamiento mediante herramientas digitales de análisis de
+              competencias, recomendación de oportunidades y localización geográfica, contribuyendo a una inserción laboral más
+              accesible, transparente y basada en las capacidades profesionales de las personas.</p>
           </div>
         </div>
       </div>
@@ -305,4 +319,5 @@ $sedeInicial = $sedes[0] ?? [
 
   <script src="assets/js/mapa.js"></script>
 </body>
+
 </html>
